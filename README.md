@@ -16,8 +16,8 @@ Live demo: see the Devpost page. Built for SLAY HACKS 2026 (November 7 to Decemb
 
 | Concern | What Sortie does |
 | --- | --- |
-| Student privacy | Names are replaced by `S01`, `S02`, ... **in the browser**. Names written inside answers are blanked, and emails, phone numbers and links are removed (again on the server). The key back to names never leaves the page, and "See exactly what is sent" shows the payload. |
-| Made-up evidence | The model must quote each student. Code keeps a quote only if it appears word for word in that student's answer (case, spacing and curly quotes ignored); otherwise the full answer is shown instead. |
+| Student privacy | Names are replaced by `S01`, `S02`, ... **in the browser**. Only the name and answer columns of a CSV/TSV are kept. Every part of every name (split on spaces, commas, hyphens, apostrophes; Unicode-normalised; Korean and Chinese given names with attached particles) is blanked inside answers, the question and the answer key, and emails, phone numbers and links are removed (again on the server). The key back to names never leaves the page, and "See exactly what is sent" shows the payload. Limit: a name the teacher did not list (a classmate from another class) cannot be recognised. |
+| Made-up evidence | The model must quote each student. Code looks the quote up in that student's answer (case, spacing and curly quotes ignored) and shows the matching part of the **student's own text**; quotes under 3 characters or not found are dropped and the full answer is shown instead. |
 | Lost students | Code checks that every student lands in exactly one group. Ids the model invents are dropped; students it skips go to a visible "Not placed by the model" group. |
 | Grading by AI | Sortie never scores anyone. It groups ideas; the teacher can move any student. Talk partners are made by a plain rule (each learner paired in turn with a sound-reasoning student), not by the model. |
 | Prompt injection in answers | Answers are wrapped as data (angle brackets neutralised so an answer cannot close its tag). The system prompt tells the model not to follow instructions inside answers. The sample class includes one such answer. |
@@ -48,7 +48,7 @@ restore names locally <--- groups, partners, checks -------------
 npm install
 echo ANTHROPIC_API_KEY=sk-ant-... > .env
 npm start            # http://127.0.0.1:8795
-npm test             # 20 tests, no network
+npm test             # 34 tests, no network
 ```
 
 Sample classes work without a key (they open a saved run). `node --env-file=.env scripts/run-sample.mjs fractions falling tree-mass` refreshes the saved runs.
