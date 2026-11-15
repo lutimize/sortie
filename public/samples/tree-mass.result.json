@@ -1,0 +1,241 @@
+{
+  "groups": [
+    {
+      "id": "g1",
+      "kind": "misconception",
+      "label": "The tree's mass comes from dirt and soil",
+      "why": "Soil is visible and the roots are where the plant meets the ground, so students assume the plant is built from what it takes in there. Most of the mass is actually built from air.",
+      "move": "Hand out a small bag of dry soil and ask students to guess what fraction of a tree's dry mass it is. Then show the chart of where the mass comes from: most is carbon from CO2, a little from water, and only a small amount from soil minerals.",
+      "check": "If a 1000 kg tree were uprooted and its soil removed, would the tree's mass drop by mostly soil or by very little? Explain in one sentence.",
+      "members": [
+        {
+          "sid": "S01",
+          "quote": "the roots suck up dirt"
+        },
+        {
+          "sid": "S05",
+          "quote": "soil"
+        },
+        {
+          "sid": "S12",
+          "quote": "the soil. that's why you need fertilizer"
+        },
+        {
+          "sid": "S17",
+          "quote": "the dirt"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "kind": "misconception",
+      "label": "Most of the mass is water and ground nutrients",
+      "why": "Trees drink a lot of water and the roots take in nutrients, so students link the plant's intake to its body mass. Water passes through the tree and mostly leaves by transpiration, so it is not the main building material.",
+      "move": "Show a wilting plant and a well-watered one. Ask students to trace where a carbon atom in the wood came from, then compare how much of a tree's dry mass is water-derived versus carbon-derived.",
+      "check": "Water is one of the raw materials in photosynthesis. Which element from the air, not from water, ends up in the sugar that becomes wood?",
+      "members": [
+        {
+          "sid": "S02",
+          "quote": "from water because trees drink a lot"
+        },
+        {
+          "sid": "S07",
+          "quote": "nutrients in the soil and water"
+        },
+        {
+          "sid": "S10",
+          "quote": "mostly water and minerals from the ground"
+        },
+        {
+          "sid": "S20",
+          "quote": "water"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "kind": "misconception",
+      "label": "Sunlight or sunshine is what adds the mass",
+      "why": "Sunlight is the energy source for growth, and students confuse energy input with material. Light gives energy but adds no matter to the plant.",
+      "move": "Ask students to name the energy source and the material source separately. Show a sentence frame: Light gives ___ (energy), and the tree gets its mass from ___ (carbon dioxide and water). Have them fill it in.",
+      "check": "Does sunlight add any atoms to a tree? Answer yes or no and say which atoms the tree does gain.",
+      "members": [
+        {
+          "sid": "S03",
+          "quote": "the mass comes from the sun"
+        },
+        {
+          "sid": "S09",
+          "quote": "from the sunlight because plants need light to grow"
+        },
+        {
+          "sid": "S15",
+          "quote": "from water and sunlight, they combine to make the tree"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "kind": "misconception",
+      "label": "The mass is already inside the seed",
+      "why": "Seeds store food and a plan for growth, so students assume the seed holds all the material the tree will become. The seed is tiny, so the stored food can only start growth.",
+      "move": "Show a bean seed and a seedling. Ask students to estimate the seed's mass, then have them weigh the seed and compare it to a mature tree. Discuss where the extra mass must come from.",
+      "check": "A 1 gram seed grows into a tree of 1000 kg. Name the main source of the extra mass.",
+      "members": [
+        {
+          "sid": "S14",
+          "quote": "it comes from the seed, the seed has everything in it"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "kind": "partial",
+      "label": "Photosynthesis makes the mass, but the source is unstated",
+      "why": "Students know photosynthesis produces the tree's body but do not say the raw input, which is carbon dioxide. They have the process name without the ingredient.",
+      "move": "Ask students to write the photosynthesis equation in words with carbon dioxide and water as inputs. Then ask which input supplies the carbon in the wood.",
+      "check": "In photosynthesis, which gas from the air supplies the carbon for sugar and wood?",
+      "members": [
+        {
+          "sid": "S06",
+          "quote": "from food it makes in photosynthesis"
+        },
+        {
+          "sid": "S18",
+          "quote": "from sugar it makes from the sun"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "kind": "unclear",
+      "label": "Only the word photosynthesis, no reasoning",
+      "why": "A single process name does not show which material the student thinks forms the mass.",
+      "move": "Ask the student to finish the sentence: the tree's mass comes from ___ because ___.",
+      "check": "What raw material from the air does photosynthesis use to build the tree's mass?",
+      "members": [
+        {
+          "sid": "S11",
+          "quote": "photosynthesis"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "kind": "correct",
+      "label": "Carbon dioxide from the air becomes the tree's body",
+      "why": "Students correctly trace the mass to carbon dioxide taken from the air and built into sugar and then wood.",
+      "move": "Extension: ask students to calculate roughly what fraction of a dry-wood mass is carbon, and why the oxygen released by photosynthesis is not part of the tree's mass.",
+      "check": "Why does the tree's mass increase even though it releases oxygen during photosynthesis?",
+      "members": [
+        {
+          "sid": "S04",
+          "quote": "From carbon dioxide in the air."
+        },
+        {
+          "sid": "S08",
+          "quote": "carbon from the air!"
+        },
+        {
+          "sid": "S13",
+          "quote": "from the air, carbon dioxide turns into glucose"
+        },
+        {
+          "sid": "S16",
+          "quote": "from CO2 and water, glucose is made then cellulose"
+        },
+        {
+          "sid": "S19",
+          "quote": "mostly from the air like [name] said, CO2"
+        }
+      ]
+    }
+  ],
+  "partners": [
+    {
+      "learner": "S01",
+      "helper": "S04",
+      "group": "g1"
+    },
+    {
+      "learner": "S05",
+      "helper": "S08",
+      "group": "g1"
+    },
+    {
+      "learner": "S12",
+      "helper": "S13",
+      "group": "g1"
+    },
+    {
+      "learner": "S17",
+      "helper": "S16",
+      "group": "g1"
+    },
+    {
+      "learner": "S02",
+      "helper": "S19",
+      "group": "g2"
+    },
+    {
+      "learner": "S07",
+      "helper": "S04",
+      "group": "g2"
+    },
+    {
+      "learner": "S10",
+      "helper": "S08",
+      "group": "g2"
+    },
+    {
+      "learner": "S20",
+      "helper": "S13",
+      "group": "g2"
+    },
+    {
+      "learner": "S03",
+      "helper": "S16",
+      "group": "g3"
+    },
+    {
+      "learner": "S09",
+      "helper": "S19",
+      "group": "g3"
+    },
+    {
+      "learner": "S15",
+      "helper": "S04",
+      "group": "g3"
+    },
+    {
+      "learner": "S14",
+      "helper": "S08",
+      "group": "g4"
+    },
+    {
+      "learner": "S06",
+      "helper": "S13",
+      "group": "g5"
+    },
+    {
+      "learner": "S18",
+      "helper": "S16",
+      "group": "g5"
+    }
+  ],
+  "issues": {
+    "unknownIds": 0,
+    "duplicates": 0,
+    "quotesRejected": 0,
+    "unplaced": 0
+  },
+  "notes": "Several answers are short or give only a source without a mechanism, so the groups reflect what each answer names. S19 quotes a classmate by name; the name was treated as a placeholder and does not affect the grouping.",
+  "meta": {
+    "model": "claude-haiku-5-5",
+    "ms": 17027,
+    "inputTokens": 2044,
+    "outputTokens": 3577,
+    "at": "2026-11-15T17:47:51.383Z",
+    "saved": true
+  }
+}

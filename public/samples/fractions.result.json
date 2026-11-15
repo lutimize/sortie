@@ -1,0 +1,229 @@
+{
+  "groups": [
+    {
+      "id": "g1",
+      "kind": "misconception",
+      "label": "A bigger bottom number makes the fraction bigger",
+      "why": "Students often read the denominator as a size, like a whole number, so 8 seems bigger than 5. They may not yet see that more pieces means each piece is smaller.",
+      "move": "Draw two identical bars. Split one into 5 equal parts and the other into 8. Shade 3 parts in each and ask which shaded part is bigger. Then ask which bar has the bigger slices.",
+      "check": "Which is bigger, 2/3 or 2/7? Explain using the size of the pieces.",
+      "members": [
+        {
+          "sid": "S01",
+          "quote": "8 is bigger than 5"
+        },
+        {
+          "sid": "S03",
+          "quote": "bigger number on the bottom"
+        },
+        {
+          "sid": "S06",
+          "quote": "8 ＞ 5"
+        },
+        {
+          "sid": "S08",
+          "quote": "more pieces"
+        },
+        {
+          "sid": "S12",
+          "quote": "8 is the biggest number"
+        },
+        {
+          "sid": "S15",
+          "quote": "eighths are more than fifths"
+        },
+        {
+          "sid": "S17",
+          "quote": "8 is more"
+        },
+        {
+          "sid": "S19",
+          "quote": "more parts"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "kind": "misconception",
+      "label": "Same top number means the fractions are equal",
+      "why": "Students may focus on the matching numerators and forget that the denominator sets the size of each piece.",
+      "move": "Put 3/4 and 3/8 on a number line from 0 to 1 and have students mark each one. Ask what the top number tells them and what the bottom number tells them.",
+      "check": "Are 4/9 and 4/6 equal? Explain what the bottom number tells you about the pieces.",
+      "members": [
+        {
+          "sid": "S04",
+          "quote": "they both have 3"
+        },
+        {
+          "sid": "S11",
+          "quote": "same, 3 and 3"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "kind": "unclear",
+      "label": "Answer given with no reasoning",
+      "why": "These responses show an answer but no reasoning that can be read, so the idea behind them cannot be identified.",
+      "move": "Ask these students to explain their answer in one sentence, using a picture if helpful.",
+      "check": "Which is bigger, 3/8 or 3/5? Tell me one thing you noticed about the pieces.",
+      "members": [
+        {
+          "sid": "S14",
+          "quote": "3/5"
+        },
+        {
+          "sid": "S21",
+          "quote": "they are equal"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "kind": "unclear",
+      "label": "Multiplying the numerator by each denominator shows 3/5 is bigger",
+      "why": "The calculated products 24 and 15 do not show which fraction is bigger, and the answer does not follow from them. The reasoning is not sound.",
+      "move": "Ask the student to say which product is larger, and what that would tell us about the fractions. Then go back to the bars to check.",
+      "check": "Is 3x8 bigger than 3x5 a reason that 3/8 is bigger than 3/5? Explain.",
+      "members": [
+        {
+          "sid": "S16",
+          "quote": "I did 3x8=24 and 3x5=15"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "kind": "correct",
+      "label": "Fewer, bigger pieces make the bigger fraction when the top matches",
+      "why": "The student recognises that when the numerator is the same, the fraction with fewer parts has larger parts and so is bigger.",
+      "move": "Extension: give pairs such as 2/3 and 2/5, and ask students to explain which is bigger without using a picture.",
+      "check": "Without drawing, which is bigger, 5/6 or 5/9? Explain why.",
+      "members": [
+        {
+          "sid": "S02",
+          "quote": "if you cut a pizza in 5 the slices are bigger than if you cut it in 8"
+        },
+        {
+          "sid": "S05",
+          "quote": "fifths are bigger pieces"
+        },
+        {
+          "sid": "S13",
+          "quote": "the smaller the bottom number the bigger the pieces"
+        },
+        {
+          "sid": "S18",
+          "quote": "smaller bottom means bigger pieces"
+        },
+        {
+          "sid": "S22",
+          "quote": "5 pieces is bigger pieces"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "kind": "correct",
+      "label": "Checking with decimals, distance from a whole, or half",
+      "why": "These students used a benchmark or conversion to a decimal, which is sound reasoning and gives a clear answer.",
+      "move": "Extension: ask students to order 3/8, 3/5, and 1/2 using the benchmark that works best for them.",
+      "check": "Which is bigger, 5/8 or 4/7? Use a benchmark or decimal to explain.",
+      "members": [
+        {
+          "sid": "S09",
+          "quote": "3/5 = 0.6 and 3/8 = 0.375"
+        },
+        {
+          "sid": "S10",
+          "quote": "3/8 is 5 away from a whole and 3/5 is only 2 away"
+        },
+        {
+          "sid": "S20",
+          "quote": "3/5 is more than half and 3/8 is less than half"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "kind": "correct",
+      "label": "Shaded bars show 3/5 covers more than 3/8",
+      "why": "The student compared two drawn bars and saw that the shaded part of 3/5 covers more of the whole.",
+      "move": "Extension: ask students to draw two bars that show 3/5 and 3/8 and to label the piece size on each one.",
+      "check": "Draw bars to show whether 4/7 or 5/9 covers more. Which piece size did you use?",
+      "members": [
+        {
+          "sid": "S07",
+          "quote": "3/5 covered more of the bar"
+        }
+      ]
+    }
+  ],
+  "partners": [
+    {
+      "learner": "S01",
+      "helper": "S02",
+      "group": "g1"
+    },
+    {
+      "learner": "S03",
+      "helper": "S05",
+      "group": "g1"
+    },
+    {
+      "learner": "S06",
+      "helper": "S13",
+      "group": "g1"
+    },
+    {
+      "learner": "S08",
+      "helper": "S18",
+      "group": "g1"
+    },
+    {
+      "learner": "S12",
+      "helper": "S22",
+      "group": "g1"
+    },
+    {
+      "learner": "S15",
+      "helper": "S09",
+      "group": "g1"
+    },
+    {
+      "learner": "S17",
+      "helper": "S10",
+      "group": "g1"
+    },
+    {
+      "learner": "S19",
+      "helper": "S20",
+      "group": "g1"
+    },
+    {
+      "learner": "S04",
+      "helper": "S07",
+      "group": "g2"
+    },
+    {
+      "learner": "S11",
+      "helper": "S02",
+      "group": "g2"
+    }
+  ],
+  "issues": {
+    "unknownIds": 0,
+    "duplicates": 0,
+    "quotesRejected": 0,
+    "unplaced": 0
+  },
+  "notes": "S16's multiplication reasoning does not support its answer, so it is marked unclear. S17 gives 'because [name] said so' and relies on a classmate's answer, with no reasoning of its own. S14 and S21 contain no reasoning to read.",
+  "meta": {
+    "model": "claude-haiku-5-5",
+    "ms": 18279,
+    "inputTokens": 2187,
+    "outputTokens": 4187,
+    "at": "2026-11-15T17:47:16.746Z",
+    "saved": true
+  }
+}

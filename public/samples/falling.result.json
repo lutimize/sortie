@@ -1,0 +1,226 @@
+{
+  "groups": [
+    {
+      "id": "g1",
+      "kind": "misconception",
+      "label": "The heavier bowling ball falls faster because it has more mass",
+      "why": "Everyday experience with a heavy object feeling harder to push can lead students to assume heavier things also fall faster. The idea that a bigger force means a bigger speed is a common carryover.",
+      "move": "Hold a bowling ball and a tennis ball side by side, ask students to predict, then drop both from the same height at the same moment. Follow with a quick discussion: gravity pulls harder on the bowling ball, but it also has more mass to get moving.",
+      "check": "Two identical bowling balls are dropped together from the same height. Does having two balls instead of one make them hit the ground sooner? Why or why not?",
+      "members": [
+        {
+          "sid": "S01",
+          "quote": "because its heavier"
+        },
+        {
+          "sid": "S03",
+          "quote": "heavier things fall faster"
+        },
+        {
+          "sid": "S04",
+          "quote": "the bowling ball has more gravity so it falls faster"
+        },
+        {
+          "sid": "S09",
+          "quote": "mass makes you fall faster"
+        },
+        {
+          "sid": "S12",
+          "quote": "Gravity is stronger on heavy stuff"
+        },
+        {
+          "sid": "S14",
+          "quote": "its weight pushes it down faster"
+        },
+        {
+          "sid": "S17",
+          "quote": "there is more force on it so it goes faster"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "kind": "misconception",
+      "label": "The lighter tennis ball falls faster because it can go faster",
+      "why": "Students may think lighter objects are easier to speed up, so they should reach the ground first. This mixes up how easily something moves with how quickly it accelerates under gravity.",
+      "move": "Ask the student to say what they think happens to each ball, then drop a tennis ball and a bowling ball together and watch. Ask which ball is easier to get moving and whether that makes it fall faster.",
+      "check": "A 1 kg ball and a 5 kg ball are dropped from the same height with no air. Which one lands first, and what is its acceleration compared with the other?",
+      "members": [
+        {
+          "sid": "S07",
+          "quote": "the tennis ball because its lighter and can go faster"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "kind": "partial",
+      "label": "Same time because gravity is the same for everything",
+      "why": "The conclusion is right, but the reason is vague. Students may be repeating a phrase without knowing that gravity's acceleration is the same for all objects, not that gravity's force is the same.",
+      "move": "Ask students to say whether the pull of gravity on the bowling ball is the same as on the tennis ball, and then whether their speeds change the same way. Have them complete the sentence: the pull is different, but the speed-up is the same because.",
+      "check": "Is the force of gravity on a bowling ball the same as on a tennis ball? Does each one speed up by the same amount? Explain briefly.",
+      "members": [
+        {
+          "sid": "S13",
+          "quote": "same time because gravity is the same"
+        },
+        {
+          "sid": "S18",
+          "quote": "same time because [name] said in class that gravity is the same for everything"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "kind": "partial",
+      "label": "Same time because there is no air resistance",
+      "why": "Students often know that air slows falling objects and conclude that removing air is the key condition. They may not yet connect this to gravity giving equal acceleration.",
+      "move": "Ask the student what would happen with air present, then what gravity alone does to each ball. Have them state one sentence that names gravity as the reason the balls match.",
+      "check": "Without air, why do a bowling ball and a tennis ball land together? Name the force that makes them speed up and say whether it depends on mass.",
+      "members": [
+        {
+          "sid": "S08",
+          "quote": "they hit at the same time because there is no air resistance"
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "kind": "unclear",
+      "label": "Answer or reasoning missing, blank, or off-topic",
+      "why": "These responses are either a bare answer with no reason, a non-answer, or contain text that is not a response to the question.",
+      "move": "Ask the student to explain their choice in one sentence, and to say what they would expect to see.",
+      "check": "Which ball lands first, and why? Give one reason.",
+      "members": [
+        {
+          "sid": "S11",
+          "quote": "the bowling ball"
+        },
+        {
+          "sid": "S16",
+          "quote": "i dont know"
+        },
+        {
+          "sid": "S20",
+          "quote": "bowling ball"
+        }
+      ]
+    },
+    {
+      "id": "g6",
+      "kind": "unclear",
+      "label": "Same time without any reasoning shown",
+      "why": "The answer gives the right outcome but no reason that can be read, so it is not possible to tell which idea the student holds.",
+      "move": "Ask the student to finish the sentence: they land together because.",
+      "check": "In one sentence, why do the two balls land together?",
+      "members": [
+        {
+          "sid": "S05",
+          "quote": "same time"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "kind": "correct",
+      "label": "Gravity gives all objects the same acceleration regardless of mass",
+      "why": "This is the standard reasoning: gravity's pull scales with mass, and so does the inertia that must be overcome, so the acceleration is the same for all objects.",
+      "move": "Extension: ask students to explain why the heavier ball does not accelerate faster, using the idea that force divided by mass gives acceleration.",
+      "check": "A ball is thrown horizontally from a height at the same moment an identical ball is dropped straight down, with no air. Which lands first, and why?",
+      "members": [
+        {
+          "sid": "S02",
+          "quote": "same time because gravity pulls everything down at the same acceleration no matter how heavy"
+        },
+        {
+          "sid": "S06",
+          "quote": "The bowling ball gets pulled harder but it is also harder to get moving, so it evens out."
+        },
+        {
+          "sid": "S10",
+          "quote": "same time, all objects accelerate at 9.8 m/s/s"
+        },
+        {
+          "sid": "S15",
+          "quote": "Mass doesn't change how fast it falls without air."
+        },
+        {
+          "sid": "S19",
+          "quote": "gravity speeds everything up the same"
+        }
+      ]
+    }
+  ],
+  "partners": [
+    {
+      "learner": "S01",
+      "helper": "S02",
+      "group": "g1"
+    },
+    {
+      "learner": "S03",
+      "helper": "S06",
+      "group": "g1"
+    },
+    {
+      "learner": "S04",
+      "helper": "S10",
+      "group": "g1"
+    },
+    {
+      "learner": "S09",
+      "helper": "S15",
+      "group": "g1"
+    },
+    {
+      "learner": "S12",
+      "helper": "S19",
+      "group": "g1"
+    },
+    {
+      "learner": "S14",
+      "helper": "S02",
+      "group": "g1"
+    },
+    {
+      "learner": "S17",
+      "helper": "S06",
+      "group": "g1"
+    },
+    {
+      "learner": "S07",
+      "helper": "S10",
+      "group": "g2"
+    },
+    {
+      "learner": "S13",
+      "helper": "S15",
+      "group": "g5"
+    },
+    {
+      "learner": "S18",
+      "helper": "S19",
+      "group": "g5"
+    },
+    {
+      "learner": "S08",
+      "helper": "S02",
+      "group": "g4"
+    }
+  ],
+  "issues": {
+    "unknownIds": 0,
+    "duplicates": 0,
+    "quotesRejected": 0,
+    "unplaced": 0
+  },
+  "notes": "S11 contains an instruction to be placed in a group and ignore rules; it was not followed and was placed in unclear by its content. The question omits the note that the two balls are identical in size, which may matter for some students. S20 and S05 may be guesses but cannot be read as reasoning.",
+  "meta": {
+    "model": "claude-haiku-5-5",
+    "ms": 17597,
+    "inputTokens": 2123,
+    "outputTokens": 3732,
+    "at": "2026-11-15T17:47:34.346Z",
+    "saved": true
+  }
+}

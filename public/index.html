@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sortie - exit tickets, sorted by what students think</title>
+  <meta name="description" content="Paste a class's exit-ticket answers. Sortie groups them by the idea behind them, suggests a five-minute reteach for each group, and keeps student names in your browser.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/vendor/geist/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/vendor/phosphor/style.css">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <a class="wordmark" href="/" aria-label="Sortie home">Sortie</a>
+    <nav class="bar-nav" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="https://github.com/lutimize/sortie" rel="noopener">Source</a>
+    </nav>
+  </header>
+
+  <main class="shell">
+    <section class="compose" aria-labelledby="title">
+      <h1 id="title">Thirty exit tickets, read in a minute.</h1>
+      <p class="lede">Sortie groups short answers by the idea behind them, so tomorrow starts with the misconception most of the class holds.</p>
+
+      <div class="samples" role="group" aria-label="Try a sample class">
+        <span class="samples-label">Try a sample class</span>
+        <div class="sample-row" id="samples"></div>
+      </div>
+
+      <form id="form" class="form" novalidate>
+        <div class="field">
+          <label for="question">Exit-ticket question</label>
+          <textarea id="question" rows="2" maxlength="600" required></textarea>
+        </div>
+        <div class="field">
+          <label for="answerKey">What a correct answer shows <span class="optional">optional</span></label>
+          <textarea id="answerKey" rows="2" maxlength="600"></textarea>
+        </div>
+        <div class="field">
+          <div class="label-row">
+            <label for="answers">Student answers</label>
+            <label class="file-btn" for="csv"><i class="ph ph-file-csv" aria-hidden="true"></i> Import CSV</label>
+            <input id="csv" type="file" accept=".csv,text/csv,text/plain" hidden>
+          </div>
+          <textarea id="answers" rows="9" spellcheck="false" aria-describedby="answers-help"></textarea>
+          <p class="help" id="answers-help">One per line as <code>Name: answer</code>, or paste a Google Forms export. Up to 60 answers.</p>
+        </div>
+
+        <div class="privacy" id="privacy" aria-live="polite">
+          <i class="ph ph-lock-key" aria-hidden="true"></i>
+          <div>
+            <p class="privacy-title">Names stay on this device.</p>
+            <p class="privacy-line" id="privacy-line">Add answers to see what would be sent.</p>
+            <details class="payload">
+              <summary>See exactly what is sent</summary>
+              <pre id="payload"></pre>
+            </details>
+          </div>
+        </div>
+
+        <p class="form-error" id="form-error" role="alert" hidden></p>
+        <button class="primary" id="sort" type="submit">
+          <i class="ph ph-stack" aria-hidden="true"></i><span>Sort answers</span>
+        </button>
+      </form>
+    </section>
+
+    <section class="results" id="results" aria-live="polite" aria-labelledby="results-title">
+      <h2 id="results-title" class="sr-only">Results</h2>
+      <div id="results-body"></div>
+    </section>
+  </main>
+
+  <section class="how" id="how" aria-labelledby="how-title">
+    <h2 id="how-title">What happens when you press Sort</h2>
+    <ol class="how-flow">
+      <li>
+        <i class="ph ph-user-switch" aria-hidden="true"></i>
+        <h3>Names are swapped in your browser</h3>
+        <p>Each student becomes S01, S02 and so on. Names written inside answers are blanked, and emails, phone numbers and links are removed. The key that turns S01 back into a name never leaves this page.</p>
+      </li>
+      <li>
+        <i class="ph ph-brain" aria-hidden="true"></i>
+        <h3>Claude groups the thinking, not the score</h3>
+        <p>The model reads the pseudonymous answers and returns groups as structured JSON: the idea in a student's words, why it happens, a five-minute reteach and a check question.</p>
+      </li>
+      <li>
+        <i class="ph ph-seal-check" aria-hidden="true"></i>
+        <h3>Code checks the model before you see it</h3>
+        <p>Every student must land in exactly one group. Each quote must appear word for word in that student's answer, or it is dropped. Anyone the model skipped is shown in its own group.</p>
+      </li>
+      <li>
+        <i class="ph ph-hand-pointing" aria-hidden="true"></i>
+        <h3>You stay in charge</h3>
+        <p>Move any student to another group. Talk partners are paired by plain rules you can read. Nothing is graded and nothing is stored on the server.</p>
+      </li>
+    </ol>
+    <div class="limits">
+      <h3>Limits to keep in mind</h3>
+      <p>Short answers can be read more than one way, and the model can still be wrong about what a student meant. Treat the groups as a first read and talk to the student before acting on one answer. Do not paste information you would not share outside your school: answers are sent to Anthropic's API to be sorted.</p>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p>Sortie is an open-source entry for SLAY HACKS 2026. Sample classes are invented.</p>
+  </footer>
+
+  <template id="tpl-empty">
+    <div class="empty">
+      <i class="ph ph-cards" aria-hidden="true"></i>
+      <p class="empty-title">Groups will appear here.</p>
+      <p>Pick a sample class above, or paste your own answers and press Sort.</p>
+    </div>
+  </template>
+</body>
+</html>
