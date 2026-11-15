@@ -1,42 +1,16 @@
 {
   "groups": [
     {
-      "id": "g1",
+      "id": "g5",
       "kind": "misconception",
-      "label": "The tree's mass comes from dirt and soil",
-      "why": "Soil is visible and the roots are where the plant meets the ground, so students assume the plant is built from what it takes in there. Most of the mass is actually built from air.",
-      "move": "Hand out a small bag of dry soil and ask students to guess what fraction of a tree's dry mass it is. Then show the chart of where the mass comes from: most is carbon from CO2, a little from water, and only a small amount from soil minerals.",
-      "check": "If a 1000 kg tree were uprooted and its soil removed, would the tree's mass drop by mostly soil or by very little? Explain in one sentence.",
+      "label": "Mass comes mainly from soil, nutrients and minerals",
+      "why": "Plants are fed through roots and fertilizer is sold for growth, so students assume the bulk of a plant is made from what it takes up from the ground.",
+      "move": "Weigh a handful of dry soil with a scale, then weigh a dried leaf or a piece of wood from the same plant to show how little soil the plant's mass can account for.",
+      "check": "A pot of soil loses 2 kg of dry mass after a tree grows in it. What can you say about where the tree's mass came from?",
       "members": [
         {
           "sid": "S01",
-          "quote": "the roots suck up dirt"
-        },
-        {
-          "sid": "S05",
-          "quote": "soil"
-        },
-        {
-          "sid": "S12",
-          "quote": "the soil. that's why you need fertilizer"
-        },
-        {
-          "sid": "S17",
-          "quote": "the dirt"
-        }
-      ]
-    },
-    {
-      "id": "g2",
-      "kind": "misconception",
-      "label": "Most of the mass is water and ground nutrients",
-      "why": "Trees drink a lot of water and the roots take in nutrients, so students link the plant's intake to its body mass. Water passes through the tree and mostly leaves by transpiration, so it is not the main building material.",
-      "move": "Show a wilting plant and a well-watered one. Ask students to trace where a carbon atom in the wood came from, then compare how much of a tree's dry mass is water-derived versus carbon-derived.",
-      "check": "Water is one of the raw materials in photosynthesis. Which element from the air, not from water, ends up in the sugar that becomes wood?",
-      "members": [
-        {
-          "sid": "S02",
-          "quote": "from water because trees drink a lot"
+          "quote": "from the soil, the roots suck up dirt and nutrients"
         },
         {
           "sid": "S07",
@@ -47,58 +21,26 @@
           "quote": "mostly water and minerals from the ground"
         },
         {
-          "sid": "S20",
-          "quote": "water"
-        }
-      ]
-    },
-    {
-      "id": "g3",
-      "kind": "misconception",
-      "label": "Sunlight or sunshine is what adds the mass",
-      "why": "Sunlight is the energy source for growth, and students confuse energy input with material. Light gives energy but adds no matter to the plant.",
-      "move": "Ask students to name the energy source and the material source separately. Show a sentence frame: Light gives ___ (energy), and the tree gets its mass from ___ (carbon dioxide and water). Have them fill it in.",
-      "check": "Does sunlight add any atoms to a tree? Answer yes or no and say which atoms the tree does gain.",
-      "members": [
-        {
-          "sid": "S03",
-          "quote": "the mass comes from the sun"
-        },
-        {
-          "sid": "S09",
-          "quote": "from the sunlight because plants need light to grow"
-        },
-        {
-          "sid": "S15",
-          "quote": "from water and sunlight, they combine to make the tree"
+          "sid": "S12",
+          "quote": "the soil. that's why you need fertilizer"
         }
       ]
     },
     {
       "id": "g4",
       "kind": "misconception",
-      "label": "The mass is already inside the seed",
-      "why": "Seeds store food and a plan for growth, so students assume the seed holds all the material the tree will become. The seed is tiny, so the stored food can only start growth.",
-      "move": "Show a bean seed and a seedling. Ask students to estimate the seed's mass, then have them weigh the seed and compare it to a mature tree. Discuss where the extra mass must come from.",
-      "check": "A 1 gram seed grows into a tree of 1000 kg. Name the main source of the extra mass.",
+      "label": "Sunlight is what the plant's mass is made of",
+      "why": "Students see that light is needed for growth and treat the energy source as the material that becomes the plant.",
+      "move": "Hold up a small bag of sugar and say light is like the power in a kitchen, not the ingredients; ask students which items were actually put into the recipe.",
+      "check": "If a plant is kept in the dark but given all the CO2 and water it needs, does it gain mass, and why or why not?",
       "members": [
         {
-          "sid": "S14",
-          "quote": "it comes from the seed, the seed has everything in it"
-        }
-      ]
-    },
-    {
-      "id": "g5",
-      "kind": "partial",
-      "label": "Photosynthesis makes the mass, but the source is unstated",
-      "why": "Students know photosynthesis produces the tree's body but do not say the raw input, which is carbon dioxide. They have the process name without the ingredient.",
-      "move": "Ask students to write the photosynthesis equation in words with carbon dioxide and water as inputs. Then ask which input supplies the carbon in the wood.",
-      "check": "In photosynthesis, which gas from the air supplies the carbon for sugar and wood?",
-      "members": [
+          "sid": "S03",
+          "quote": "the sun gives it energy to grow so the mass comes from the sun"
+        },
         {
-          "sid": "S06",
-          "quote": "from food it makes in photosynthesis"
+          "sid": "S09",
+          "quote": "from the sunlight because plants need light to grow"
         },
         {
           "sid": "S18",
@@ -107,26 +49,98 @@
       ]
     },
     {
-      "id": "g7",
-      "kind": "unclear",
-      "label": "Only the word photosynthesis, no reasoning",
-      "why": "A single process name does not show which material the student thinks forms the mass.",
-      "move": "Ask the student to finish the sentence: the tree's mass comes from ___ because ___.",
-      "check": "What raw material from the air does photosynthesis use to build the tree's mass?",
+      "id": "g6",
+      "kind": "misconception",
+      "label": "Mass comes from water because trees drink a lot",
+      "why": "Trees take up large volumes of water, so students link the water they drink to the mass they build.",
+      "move": "Show a dried wood sample and ask how much water was in it before drying; explain that water mostly leaves and that the solid left behind is built from carbon.",
+      "check": "A tree takes in 1000 litres of water. Does that mean the tree gained 1000 kg, and why not?",
       "members": [
         {
-          "sid": "S11",
-          "quote": "photosynthesis"
+          "sid": "S02",
+          "quote": "from water because trees drink a lot"
+        },
+        {
+          "sid": "S20",
+          "quote": "water"
         }
       ]
     },
     {
-      "id": "g6",
+      "id": "g7",
+      "kind": "misconception",
+      "label": "The seed already contains all the mass",
+      "why": "Students think the seed holds the full plant inside, so growth looks like unfolding rather than building from outside materials.",
+      "move": "Compare a seed's mass with a seedling after a few weeks of growth, and ask where the extra mass must have come from.",
+      "check": "A seed weighs 0.5 g and grows into a tree weighing 500 kg. What must have supplied the extra mass?",
+      "members": [
+        {
+          "sid": "S14",
+          "quote": "it comes from the seed, the seed has everything in it"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "kind": "partial",
+      "label": "It comes from photosynthesis, or from water and sunlight",
+      "why": "Photosynthesis is the right process, but these answers do not say which raw material supplies the carbon, so the source is left out.",
+      "move": "Draw the photosynthesis equation with arrows labeled CO2, water, light, sugar, and ask the student to circle which input supplies the carbon.",
+      "check": "In photosynthesis, which input provides the carbon atoms that become part of the wood?",
+      "members": [
+        {
+          "sid": "S06",
+          "quote": "from food it makes in photosynthesis"
+        },
+        {
+          "sid": "S15",
+          "quote": "from water and sunlight"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "kind": "partial",
+      "label": "Mostly from the air, CO2, but no reason given",
+      "why": "The student names the right source but does not say how gas becomes wood, so the mechanism is missing.",
+      "move": "Ask the student to finish the sentence 'CO2 becomes wood because...' and have them write one step of photosynthesis in their own words.",
+      "check": "Which atoms from carbon dioxide end up in the wood, and what does the plant do with them?",
+      "members": [
+        {
+          "sid": "S19",
+          "quote": "mostly from the air like [name] said, CO2"
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "kind": "unclear",
+      "label": "One word or term with no explanation",
+      "why": "These answers are a single word or term with no reasoning that shows what the student thinks.",
+      "move": "Ask the student to finish a full sentence about where the tree's mass comes from and why.",
+      "check": "Where does most of the tree's mass come from, and how do you know?",
+      "members": [
+        {
+          "sid": "S05",
+          "quote": "soil"
+        },
+        {
+          "sid": "S11",
+          "quote": "photosynthesis"
+        },
+        {
+          "sid": "S17",
+          "quote": "the dirt"
+        }
+      ]
+    },
+    {
+      "id": "g1",
       "kind": "correct",
-      "label": "Carbon dioxide from the air becomes the tree's body",
-      "why": "Students correctly trace the mass to carbon dioxide taken from the air and built into sugar and then wood.",
-      "move": "Extension: ask students to calculate roughly what fraction of a dry-wood mass is carbon, and why the oxygen released by photosynthesis is not part of the tree's mass.",
-      "check": "Why does the tree's mass increase even though it releases oxygen during photosynthesis?",
+      "label": "Carbon dioxide from the air is turned into sugar, then wood",
+      "why": "These answers name CO2 from the air as the source and say it becomes sugar and then wood, which is the sound account of photosynthesis.",
+      "move": "Have pairs trace one carbon atom from the air through glucose into cellulose on a whiteboard, then check that water and light are shown as energy and supplies rather than as the bulk of the mass.",
+      "check": "A tree gains 100 kg. Roughly how much of that gain came from the soil, and what is the main source of the carbon?",
       "members": [
         {
           "sid": "S04",
@@ -143,10 +157,6 @@
         {
           "sid": "S16",
           "quote": "from CO2 and water, glucose is made then cellulose"
-        },
-        {
-          "sid": "S19",
-          "quote": "mostly from the air like [name] said, CO2"
         }
       ]
     }
@@ -155,72 +165,67 @@
     {
       "learner": "S01",
       "helper": "S04",
-      "group": "g1"
-    },
-    {
-      "learner": "S05",
-      "helper": "S08",
-      "group": "g1"
-    },
-    {
-      "learner": "S12",
-      "helper": "S13",
-      "group": "g1"
-    },
-    {
-      "learner": "S17",
-      "helper": "S16",
-      "group": "g1"
-    },
-    {
-      "learner": "S02",
-      "helper": "S19",
-      "group": "g2"
+      "group": "g5"
     },
     {
       "learner": "S07",
-      "helper": "S04",
-      "group": "g2"
+      "helper": "S08",
+      "group": "g5"
     },
     {
       "learner": "S10",
-      "helper": "S08",
-      "group": "g2"
+      "helper": "S13",
+      "group": "g5"
     },
     {
-      "learner": "S20",
-      "helper": "S13",
-      "group": "g2"
+      "learner": "S12",
+      "helper": "S16",
+      "group": "g5"
     },
     {
       "learner": "S03",
-      "helper": "S16",
-      "group": "g3"
+      "helper": "S04",
+      "group": "g4"
     },
     {
       "learner": "S09",
-      "helper": "S19",
-      "group": "g3"
-    },
-    {
-      "learner": "S15",
-      "helper": "S04",
-      "group": "g3"
-    },
-    {
-      "learner": "S14",
       "helper": "S08",
       "group": "g4"
     },
     {
-      "learner": "S06",
+      "learner": "S18",
       "helper": "S13",
-      "group": "g5"
+      "group": "g4"
     },
     {
-      "learner": "S18",
+      "learner": "S02",
       "helper": "S16",
-      "group": "g5"
+      "group": "g6"
+    },
+    {
+      "learner": "S20",
+      "helper": "S04",
+      "group": "g6"
+    },
+    {
+      "learner": "S14",
+      "helper": "S08",
+      "group": "g7"
+    },
+    {
+      "learner": "S06",
+      "helper": "S13",
+      "group": "g3"
+    },
+    {
+      "learner": "S15",
+      "helper": "S16",
+      "group": "g3"
+    },
+    {
+      "learner": "S19",
+      "helper": "S04",
+      "group": "g2"
     }
   ],
   "issues": {
@@ -229,13 +234,13 @@
     "quotesRejected": 0,
     "unplaced": 0
   },
-  "notes": "Several answers are short or give only a source without a mechanism, so the groups reflect what each answer names. S19 quotes a classmate by name; the name was treated as a placeholder and does not affect the grouping.",
+  "notes": "Answers S19 names a classmate in brackets; that is treated as ordinary text and placed by its content. The question wording is clear, and most answers point to either soil, water, sunlight, or CO2, so the main teaching point is that mass comes from air and water, not soil.",
   "meta": {
     "model": "claude-haiku-5-5",
-    "ms": 17027,
-    "inputTokens": 2044,
-    "outputTokens": 3577,
-    "at": "2026-11-15T17:47:51.383Z",
+    "ms": 20294,
+    "inputTokens": 2105,
+    "outputTokens": 4388,
+    "at": "2026-11-15T18:09:15.464Z",
     "saved": true
   }
 }

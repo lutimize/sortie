@@ -107,7 +107,11 @@ button, input, textarea, select { font: inherit; color: inherit; }
   padding: 28px clamp(16px, 4vw, 40px) 56px;
   align-items: start;
 }
-.compose { position: sticky; top: 16px; }
+.compose {
+  /* Taller than the window on most laptops: scroll inside, so Sort stays reachable while reading results. */
+  position: sticky; top: 16px; max-height: calc(100dvh - 32px); overflow-y: auto;
+  overscroll-behavior: contain; padding: 0 8px 4px 0; scrollbar-width: thin;
+}
 h1 { font-size: clamp(26px, 2.4vw, 32px); line-height: 1.12; letter-spacing: -.025em; font-weight: 640; }
 .lede { margin-top: 10px; color: var(--ink-2); max-width: 44ch; }
 
@@ -268,14 +272,14 @@ textarea:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3
   display: grid; gap: 4px; font-size: 13.5px;
 }
 .member-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.member-name { font-weight: 560; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.member-name { flex: 1 1 auto; min-width: 0; font-weight: 560; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .member-name small { font: 400 11px var(--mono); color: var(--ink-3); margin-left: 4px; }
 .member q { color: var(--ink); quotes: "\201C" "\201D"; }
 .member .raw { color: var(--ink-3); font-size: 12.5px; }
 .member .flag { font: 400 11px var(--mono); color: var(--ink-3); }
 .moved { font: 400 11px var(--mono); color: var(--accent); }
 .move {
-  max-width: 120px; font-size: 12px; padding: 2px 4px; border-radius: 4px;
+  flex: 0 0 auto; max-width: 104px; font-size: 12px; padding: 2px 4px; border-radius: 4px;
   border: 1px solid var(--line); background: var(--surface); color: var(--ink-2);
 }
 
@@ -311,7 +315,7 @@ textarea:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3
 
 @media (max-width: 960px) {
   .shell { grid-template-columns: minmax(0, 1fr); }
-  .compose { position: static; }
+  .compose { position: static; max-height: none; overflow: visible; padding: 0; }
   .results { min-height: 0; }
   .empty { padding: 48px 16px; }
 }

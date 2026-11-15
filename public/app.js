@@ -132,6 +132,8 @@ async function sort() {
   els.sort.disabled = true;
   els.sort.querySelector('span').textContent = 'Sorting';
   renderLoading(p.students.length);
+  const box = $('results').getBoundingClientRect();
+  if (box.top < 0 || box.top > innerHeight - 120) $('results').scrollIntoView({ behavior: 'smooth', block: 'start' });
   try {
     const res = await fetch('/api/sort', {
       method: 'POST',
