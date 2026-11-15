@@ -41,11 +41,13 @@ const icon = (name) => h('i', { class: `ph ph-${name}`, 'aria-hidden': 'true' })
 // ---------- Preparing the payload (all local) ----------
 
 function prepare() {
-  const rows = parseResponses(els.answers.value).slice(0, LIMITS.maxStudents);
-  const { students, key, stats } = pseudonymize(rows);
-  const question = els.question.value.trim();
-  const answerKey = els.answerKey.value.trim();
-  state.prepared = { students, key, stats, question, answerKey, total: parseResponses(els.answers.value).length };
+  const all = parseResponses(els.answers.value);
+  const { students, key, stats, scrub } = pseudonymize(all.slice(0, LIMITS.maxStudents));
+  // Roster names typed into the question or the answer key are blanked too.
+  const q = scrub(els.question.value.trim());
+  const k = scrub(els.answerKey.value.trim());
+  stats.namesScrubbed += q.count + k.count;
+  state.prepared = { students, key, stats, question: q.text, answerKey: k.text, total: all.length };
   renderPrivacy();
   markStale();
 }

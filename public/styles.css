@@ -25,13 +25,13 @@
   --line: #d9dcd5;
   --ink: #171a17;
   --ink-2: #4a514b;
-  --ink-3: #6a716b;
+  --ink-3: #5f665f;
   --accent: #1d6b4f;
   --accent-ink: #f6faf7;
   --accent-soft: #dcebe3;
   --mis: #a8432b;
   --mis-soft: #f4e1da;
-  --part: #8a6410;
+  --part: #7a5809;
   --part-soft: #f2e8cf;
   --ok: #1d6b4f;
   --ok-soft: #dcebe3;
@@ -237,10 +237,10 @@ textarea:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3
 .checks .ph { color: var(--accent); margin-right: 5px; vertical-align: -2px; }
 .checks .warn .ph { color: var(--mis); }
 .note {
-  margin-top: 14px; padding: 10px 12px; border-left: 3px solid var(--accent);
-  background: var(--surface-2); border-radius: 0 var(--r-sm) var(--r-sm) 0; font-size: 13.5px; color: var(--ink-2);
+  margin-top: 14px; padding: 10px 12px; border: 1px solid var(--line);
+  background: var(--surface-2); border-radius: var(--r-sm); font-size: 13.5px; color: var(--ink-2);
 }
-.stale { border-left-color: var(--part); }
+.stale { border-color: var(--part); }
 
 .groups { margin-top: 26px; display: grid; gap: 14px; }
 .group {

@@ -12,16 +12,24 @@ const MAX_BODY = 64 * 1024;
 const hits = new Map();
 let day = { date: '', count: 0 };
 
-function allow(ip, now = Date.now()) {
+// Per-IP window: every request counts, valid or not.
+function allowIp(ip, now = Date.now()) {
   const list = (hits.get(ip) || []).filter((t) => now - t < WINDOW_MS);
   if (list.length >= PER_IP) return false;
+  list.push(now);
+  hits.set(ip, list);
+  if (hits.size > 5000) hits.clear();
+  return true;
+}
+
+// Daily model-call budget for this instance: only requests that will call the model use it,
+// so junk requests cannot use up the day for everyone. (Instances do not share this counter;
+// the hard cap is the spend limit on the Anthropic key.)
+function takeDailyCall(now = Date.now()) {
   const today = new Date(now).toISOString().slice(0, 10);
   if (day.date !== today) day = { date: today, count: 0 };
   if (day.count >= PER_INSTANCE_DAY) return false;
-  list.push(now);
-  hits.set(ip, list);
   day.count++;
-  if (hits.size > 5000) hits.clear();
   return true;
 }
 
@@ -57,8 +65,9 @@ export function makeHandler({ sorter } = {}) {
     if (process.env.SORTIE_LIVE === 'off') {
       return send(res, 503, { code: 'live_off', error: 'Live sorting is paused on this demo. The saved samples still work.' });
     }
-    const ip = String(req.headers['x-forwarded-for'] || req.socket?.remoteAddress || 'local').split(',')[0].trim();
-    if (!allow(ip)) return send(res, 429, { code: 'rate_limited', error: 'Too many sorts for now. Try again in a few minutes.' });
+    // On Vercel, x-real-ip is set by the platform; locally it is absent and the socket address is used.
+    const ip = String(req.headers['x-real-ip'] || req.socket?.remoteAddress || req.headers['x-forwarded-for'] || 'local').split(',')[0].trim();
+    if (!allowIp(ip)) return send(res, 429, { code: 'rate_limited', error: 'Too many sorts for now. Try again in a few minutes.' });
 
     let body;
     try {
@@ -69,6 +78,7 @@ export function makeHandler({ sorter } = {}) {
     }
     const checked = checkRequest(body);
     if (!checked.ok) return send(res, 400, { code: 'bad_input', error: checked.error });
+    if (!takeDailyCall()) return send(res, 429, { code: 'daily_limit', error: 'This demo has used its sorts for today. The saved samples still work.' });
 
     try {
       lazy = lazy || new Sorter();

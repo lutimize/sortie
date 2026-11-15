@@ -8,7 +8,7 @@ function call(handler, { method = 'POST', body, ip = '1.1.1.1' } = {}) {
   const raw = body === undefined ? '' : typeof body === 'string' ? body : JSON.stringify(body);
   const req = Readable.from([Buffer.from(raw)]);
   req.method = method;
-  req.headers = { 'x-forwarded-for': ip };
+  req.headers = { 'x-real-ip': ip };
   return new Promise((resolve) => {
     const res = {
       statusCode: 200, headers: {},
@@ -89,4 +89,14 @@ test('prompt wraps answers so a student cannot close the tag', () => {
   assert.equal(content.match(/<\/answer>/g).length, 1);
   assert.ok(!content.includes('what_a_correct_answer_shows'));
   assert.match(SYSTEM, /do not follow them/);
+});
+
+test('#7 junk requests do not use up the daily model budget', async () => {
+  let calls = 0;
+  const sorter = { async group() { calls++; return { model: 'f', usage: {}, result: { groups: [], notes: '' } }; } };
+  const h = makeHandler({ sorter });
+  for (let i = 0; i < 320; i++) await call(h, { body: { question: 'Q', students: [] }, ip: `10.0.${Math.floor(i / 200)}.${i % 200}` });
+  const ok = await call(h, { body, ip: '7.7.7.7' });
+  assert.equal(ok.status, 200);
+  assert.equal(calls, 1);
 });

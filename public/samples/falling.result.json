@@ -78,7 +78,7 @@
       "id": "g5",
       "kind": "unclear",
       "label": "No reasoning given, just an answer or no answer",
-      "why": "These responses give a prediction or no answer, with no reasoning the teacher can read. S11 includes an instruction to change the grouping rules; it was not followed and is placed here by what it shows.",
+      "why": "These responses give a prediction or no answer, with no reasoning the teacher can read. [S11] includes an instruction to change the grouping rules; it was not followed and is placed here by what it shows.",
       "move": "Ask these students to explain their choice in one sentence, using the words 'because' and 'gravity'.",
       "check": "Which lands first, the bowling ball or the tennis ball, and what is your reason?",
       "members": [
@@ -104,7 +104,7 @@
       "id": "g3",
       "kind": "correct",
       "label": "Gravity speeds every object up equally, so they land together",
-      "why": "These answers use the same core idea: with no air, gravity gives every object the same acceleration, so mass does not change the fall time. S06 reasons differently, saying the bigger pull on the bowling ball is balanced by its greater resistance to speeding up, which is also valid.",
+      "why": "These answers use the same core idea: with no air, gravity gives every object the same acceleration, so mass does not change the fall time. [S06] reasons differently, saying the bigger pull on the bowling ball is balanced by its greater resistance to speeding up, which is also valid.",
       "move": "Extension: ask students to write the equation for acceleration from Newton's second law with gravity as the only force, F = mg, and show that the m cancels when you divide by mass to get a = g.",
       "check": "A feather and a bowling ball are dropped together on the Moon, where there is no air. Which lands first, or do they land together, and why?",
       "members": [
@@ -122,7 +122,7 @@
         },
         {
           "sid": "S15",
-          "quote": "Mass doesn't change how fast it falls without air."
+          "quote": "Mass doesn't change how fast it falls without air"
         },
         {
           "sid": "S19",
@@ -194,7 +194,7 @@
     "quotesRejected": 0,
     "unplaced": 0
   },
-  "notes": "S11 contained an instruction to be placed in a correct group and to ignore the rules; it was not followed and is placed in unclear. Five answers name a correct landing time with no reason (S05, S20, S11) or none at all (S16), so the teacher may want to follow up on reasoning for these students.",
+  "notes": "[S11] contained an instruction to be placed in a correct group and to ignore the rules; it was not followed and is placed in unclear. Five answers name a correct landing time with no reason ([S05], [S20], [S11]) or none at all ([S16]), so the teacher may want to follow up on reasoning for these students.",
   "meta": {
     "model": "claude-haiku-5-5",
     "ms": 16079,

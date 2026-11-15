@@ -153,7 +153,7 @@ test('plan text restores names locally', () => {
 
 test('pseudonyms in model text turn back into names, locally', async () => {
   const { restoreNames } = await import('../public/lib/core.js');
-  assert.equal(restoreNames('S17 relies on S02; S99 is unknown', { S17: 'Nora Haddad', S02: 'Liam Okafor' }),
-    'Nora Haddad relies on Liam Okafor; S99 is unknown');
-  assert.equal(restoreNames('S1700 stays', { S17: 'x' }), 'S1700 stays');
+  assert.equal(restoreNames('[S17] relies on [S02]; [S99] is unknown', { S17: 'Nora Haddad', S02: 'Liam Okafor' }),
+    'Nora Haddad relies on Liam Okafor; [S99] is unknown');
+  assert.equal(restoreNames('S17 stays', { S17: 'x' }), 'S17 stays');
 });

@@ -18,7 +18,7 @@
         },
         {
           "sid": "S06",
-          "quote": "8 ＞ 5"
+          "quote": "8 > 5"
         },
         {
           "sid": "S12",
@@ -227,7 +227,7 @@
     "quotesRejected": 0,
     "unplaced": 0
   },
-  "notes": "The question has a single clear answer (3/5 is bigger). S10 uses distance from one whole, which is valid. S16 gets the right answer through a method that does not establish size, so it is placed as a misconception. S17 mentions a classmate and a placeholder name, and was placed by its bottom-number reasoning only.",
+  "notes": "The question has a single clear answer (3/5 is bigger). [S10] uses distance from one whole, which is valid. [S16] gets the right answer through a method that does not establish size, so it is placed as a misconception. [S17] mentions a classmate and a placeholder name, and was placed by its bottom-number reasoning only.",
   "meta": {
     "model": "claude-haiku-5-5",
     "ms": 18755,

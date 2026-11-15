@@ -144,7 +144,7 @@
       "members": [
         {
           "sid": "S04",
-          "quote": "From carbon dioxide in the air."
+          "quote": "From carbon dioxide in the air"
         },
         {
           "sid": "S08",
@@ -234,7 +234,7 @@
     "quotesRejected": 0,
     "unplaced": 0
   },
-  "notes": "Answers S19 names a classmate in brackets; that is treated as ordinary text and placed by its content. The question wording is clear, and most answers point to either soil, water, sunlight, or CO2, so the main teaching point is that mass comes from air and water, not soil.",
+  "notes": "Answers [S19] names a classmate in brackets; that is treated as ordinary text and placed by its content. The question wording is clear, and most answers point to either soil, water, sunlight, or CO2, so the main teaching point is that mass comes from air and water, not soil.",
   "meta": {
     "model": "claude-haiku-5-5",
     "ms": 20294,
